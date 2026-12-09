@@ -1,0 +1,17 @@
+[project]
+name = "subtle-quantize"
+version = "1.0.0"
+description = "Merge a Flux 2 Klein 9B checkpoint with a LoRA (incl. full diff) and save as bf16, AI-Toolkit bf16, fp8mixed, int8 ConvRot, mxfp8, int4 ConvRot, nvfp4 or GGUF (Q5_K_M, Q8_0, Q6_K, Q5_K_S, Q4_K_M, Q4_K_S)."
+requires-python = ">=3.9"
+dependencies = []
+classifiers = [
+    "Operating System :: OS Independent",
+    "Environment :: GPU :: NVIDIA CUDA",
+]
+
+[project.urls]
+Repository = "https://github.com/SubtleShader/ComfyUI-SubtleQuantize"
+
+[tool.comfy]
+PublisherId = "subtleshader"
+DisplayName = "Subtle Quantize"
