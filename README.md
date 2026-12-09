@@ -29,7 +29,7 @@ Nothing else to install. The node uses what ComfyUI already includes.
 | **device** | `auto` uses your GPU if available |
 | **overwrite** | Replace an existing file with the same name |
 
-3. Click **Queue** (Run).
+3. Click **Run**.
 4. When it's done, press **R** in ComfyUI to refresh the model list. The new file is in `models/diffusion_models` and loads with **Load Diffusion Model**.
 
 ## Which format should I choose?
